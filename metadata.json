@@ -1,0 +1,6 @@
+{
+  "name": "EscurriPRO - El Escurridor de Fregadero Premium con Tapa",
+  "description": "Una landing page interactiva y de alta conversión para EscurriPRO, el escurridor ajustable de doble nivel con tapa protectora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
